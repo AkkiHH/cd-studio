@@ -1,0 +1,10 @@
+# käännöstulokset
+bin/
+obj/
+poltto/out/
+CD Studio/
+
+# kuvakaappaukset ja väliaikaiset
+/*.png
+*.user
+.vs/
